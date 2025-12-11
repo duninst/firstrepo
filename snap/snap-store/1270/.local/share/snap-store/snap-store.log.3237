@@ -1,0 +1,4 @@
+2025-12-09 11:06:56.242099 ERROR error_observer: Provider snapModelProvider:SnapModelProvider#c09f6(null) failed
+	SnapDataNotFoundException: SnapDataNotFoundException: clion
+2025-12-09 11:06:56.243502 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#1c47f(null) failed
+	SnapDataNotFoundException: SnapDataNotFoundException: clion

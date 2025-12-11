@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="org.gnome.Nautilus.desktop" score="2" last-seen="1765265697"/>
+    <application id="snap-store_snap-store.desktop" score="25" last-seen="1765260660"/>
+    <application id="gnome-initial-setup.desktop" score="2" last-seen="1765260244"/>
+    <application id="firefox_firefox.desktop" score="3" last-seen="1765437574"/>
+    <application id="org.gnome.Terminal.desktop" score="15919" last-seen="1765437547"/>
+    <application id="org.gnome.Settings.desktop" score="9294" last-seen="1765437072"/>
+    <application id="update-manager.desktop" score="22" last-seen="1765261199"/>
+  </context>
+</application-state>
